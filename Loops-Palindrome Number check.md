@@ -32,7 +32,7 @@ else:
     print("Not a Palindrome")
 ```
 ## Output
-<img width="141" height="57" alt="image" src="https://github.com/user-attachments/assets/54f25f61-410f-4703-8007-f3a18c1c16b3" />
+<img width="141" height="57" alt="image" src="https://github.com/user-attachments/assets/54f25f61-410f-4703-8007-f3a18c1c16b3" /><br>
 
 
 
